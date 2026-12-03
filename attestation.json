@@ -1,9 +1,9 @@
 {
   "pluginId": "neodex.triexpress",
   "repo": "NDesumeur/neodex-plugin-triexpress",
-  "version": "1.3.0",
-  "sha256": "7e9bec290095f29174abe7dc917ed19f0a30775f778001a7e8d4c5ebc0dded9c",
-  "approvedAt": "2026-11-25T17:16:46.647Z",
+  "version": "1.3.1",
+  "sha256": "07b6150e178da18a54ba27bb64c2187392ed374a80c43b0b58136020c17aaeb9",
+  "approvedAt": "2026-12-03T13:21:55.969Z",
   "neobase": ">=4.0.0",
-  "signature": "AdsnoZ5vvxY7bDS0hG3dwVYHHgWmL5mAwd5dFGkYsbGPI2QcMXgvL5K5RKSeCz1wL2bSpXkZJBhLtwb/XULMAA=="
+  "signature": "LQq5ocLWPEBgMIv0fXJyWyMf1iWQyQZSr39uzxt2d+WVF7pgq3B4RuohI65n0NdioESRbTxkLddVa6byweeMCg=="
 }
